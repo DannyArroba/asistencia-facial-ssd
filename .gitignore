@@ -1,0 +1,19 @@
+node_modules/
+dist/
+*.log
+.env
+.env.*
+!.env.example
+serviceAccountKey.json
+
+# Datos personales: nunca subir rostros, capturas ni volcados reales
+server/data/faces/*
+!server/data/faces/.gitkeep
+server/storage/tapo/*
+!server/storage/tapo/.gitkeep
+*.sql
+!database/schema.sql
+!database/demo-data.sql
+!database/fix_text_encoding.sql
+*.tar.gz
+*.zip
